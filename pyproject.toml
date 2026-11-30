@@ -1,0 +1,23 @@
+[project]
+name = "software"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "gpiozero>=2.0.1.post3",
+    "gtts>=2.2.4",
+    "huggingface-hub>=2.4.0",
+    "llama-cpp-python>=0.3.38",
+    "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
+    "picamera2>=0.3.39",
+    "prompt-toolkit>=3.0.53",
+    "pygame>=2.6.1",
+    "rich>=15.0.0",
+    "ruff>=0.17.6",
+    "rugbypy>=3.0.0",
+    "uvicorn>=0.54.0",
+    "vosk>=0.3.45",
+]
