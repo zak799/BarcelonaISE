@@ -1,6 +1,5 @@
 # Barcelona ISE competition entry
 
-Developed by Zakariya and Muhammad.
 An AI smart home assistant designed to support Martin's safety and QoL. The system uses sensors, camera-based monitoring, voice interaction and an AI assistant to provide a more responsive home environment.
 It is paired with a dashboard for Martin's wife/carer to monitor him.
 
