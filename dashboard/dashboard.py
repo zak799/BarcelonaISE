@@ -1,4 +1,3 @@
-DASHBOARD_HTML = """
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
@@ -179,4 +178,4 @@ setInterval(updateDashboard, 1000);
 </script>
 </body>
 </html>
-"""  # AI slop i didnt have time.
+<!--  AI slop i didnt have time. -->
