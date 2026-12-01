@@ -16,43 +16,6 @@ It is paired with a dashboard for Martin's wife/carer to monitor him.
 
 ## Project structure
 
-```text
-./
-├── main.py
-├── config.py
-├── state.py
-├── requirements.txt
-├── models/
-│   ├── Qwen3-8B-Q4_K_M.gguf
-│   └── vosk-model-small-en-us-0.15/
-├── ai/
-│   ├── __init__.py
-│   ├── llm.py
-│   ├── conversation.py
-│   └── voice.py
-├── api/
-│   ├── __init__.py
-│   ├── common.py
-│   ├── routes.py
-│   ├── camera.py
-│   ├── chat.py
-│   ├── dashboard.py
-│   ├── sensors.py
-│   └── voice.py
-├── camera/
-│   ├── __init__.py
-│   ├── detection.py
-│   └── tracking.py
-├── dashboard/
-│   ├── __init__.py
-│   └── html.py
-├── rugby/
-│   ├── __init__.py
-│   └── matches.py
-└── sensors/
-    ├── __init__.py
-    └── manager.py
-```
 
 ### Module overview
 
